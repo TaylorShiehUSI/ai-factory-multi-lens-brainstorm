@@ -1,7 +1,7 @@
 # AI Factory Series 00｜Multi-Lens Brainstorm（多鏡頭隔離盲測工作流）
 
 > **📚 AI Factory 開源系列導覽**  
-> **📍 本篇：Series 00｜多鏡頭腦力激盪** → [Series 01｜5 分鐘雙 Agent 起手式](https://github.com/TaylorShiehUSI/orca-dual-agent-quickstart) → [Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook) → [Series 03｜LINE + GAS + Muse 生活實戰](https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr) → [Core｜總架構與治理藍圖](https://github.com/TaylorShiehUSI/local-ai-factory)  
+> **📍 本篇：Series 00｜多鏡頭腦力激盪** → [Series 01｜5 分鐘雙 Agent 起手式](https://github.com/TaylorShiehUSI/orca-dual-agent-quickstart) → [Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook) → [Series 03｜LINE + GAS + Muse 生活實戰](https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr) → [Series 04｜本機唯讀複核工具](https://github.com/TaylorShiehUSI/ai-factory-local-reviewer) → [Core｜總架構與治理藍圖](https://github.com/TaylorShiehUSI/local-ai-factory)  
 > **目前位置**：`Series 00`（零程式碼入門：3 個隔離 Worktree 反從眾決策）｜**建議下一步**：[Series 01｜5 分鐘雙 Agent 起手式](https://github.com/TaylorShiehUSI/orca-dual-agent-quickstart)
 
 > **別再把單一 AI 對話框當成神諭。**  
