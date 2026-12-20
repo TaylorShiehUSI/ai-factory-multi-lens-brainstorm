@@ -1,0 +1,17 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local secrets & environment
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary worktrees or scratch files
+.worktrees/
+scratch/
+*.log
