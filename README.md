@@ -1,5 +1,9 @@
 # AI Factory Series 00｜Multi-Lens Brainstorm（多鏡頭隔離盲測工作流）
 
+> **📚 AI Factory 開源系列導覽**  
+> **📍 本篇：Series 00｜多鏡頭腦力激盪** → [Series 01｜5 分鐘雙 Agent 起手式](https://github.com/TaylorShiehUSI/orca-dual-agent-quickstart) → [Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook) → [Series 03｜LINE + GAS + Muse 生活實戰](https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr) → [Core｜總架構與治理藍圖](https://github.com/TaylorShiehUSI/local-ai-factory)  
+> **目前位置**：`Series 00`（零程式碼入門：3 個隔離 Worktree 反從眾決策）｜**建議下一步**：[Series 01｜5 分鐘雙 Agent 起手式](https://github.com/TaylorShiehUSI/orca-dual-agent-quickstart)
+
 > **別再把單一 AI 對話框當成神諭。**  
 > 零程式碼、純 Markdown、15 分鐘：用 3 個互相看不見的 Git Worktree，逼出單一視窗永遠聊不出來的盲點與視角衝突。
 
@@ -85,6 +89,9 @@ git worktree add -b wt-builder ../brainstorm-wt-builder main
 
 ## AI Factory 系列定位
 
-本專案屬於 **AI Factory 系列・Series 00（零程式碼入門篇）**，用來在不寫一行程式碼的情況下，快速體驗「**角色隔離 × 跨模型制衡 × 人類拍板收斂**」的核心治理思維。
+本專案屬於 **AI Factory 開源系列・Series 00（零程式碼入門篇，對應六大場景 S2）**，用來在不寫一行程式碼的情況下，快速體驗「**角色隔離 × 跨模型制衡 × 人類拍板收斂**」的核心治理思維。
+
+- **下一步動手寫程式（5 分鐘沙盒）**：[Series 01｜orca-dual-agent-quickstart](https://github.com/TaylorShiehUSI/orca-dual-agent-quickstart)
+- **想看完整六層架構與威脅模型**：[Core｜local-ai-factory](https://github.com/TaylorShiehUSI/local-ai-factory)
 
 License: [MIT](LICENSE)
